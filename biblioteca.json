@@ -1,0 +1,17 @@
+[
+    {
+        "titulo": "Volta ao mundo em 60 dias",
+        "autor": "juliu verne",
+        "ano": "1988"
+    },
+    {
+        "titulo": "harry potter e a pedra filosofal",
+        "autor": "J.K Rowling",
+        "ano": "2003"
+    },
+    {
+        "titulo": "percy jackson e os olimpianos",
+        "autor": "rick ryordann",
+        "ano": "2006"
+    }
+]
